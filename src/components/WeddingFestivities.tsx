@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence, PanInfo } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Sparkles, Sun, Flame } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Sparkles, Flame } from 'lucide-react';
 import { weddingData, CeremonyEvent } from '../data/weddingData';
 
 const EventBadge: React.FC<{ type: CeremonyEvent['badgeIcon']; isDark?: boolean }> = ({
@@ -10,8 +10,6 @@ const EventBadge: React.FC<{ type: CeremonyEvent['badgeIcon']; isDark?: boolean 
   const iconClass = `w-7 h-7 ${isDark ? 'text-[#F6DFA4]' : 'text-[#6D1F2D]'}`;
   const renderIcon = () => {
     switch (type) {
-      case 'haldi':
-        return <Sun className={iconClass} />;
       case 'reception':
         return <Sparkles className={iconClass} />;
       case 'muhurtham':

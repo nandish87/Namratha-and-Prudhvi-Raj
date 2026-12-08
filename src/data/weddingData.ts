@@ -8,7 +8,7 @@ export interface CeremonyEvent {
   swatchColors: [string, string];
   gradient: string;
   accentText: string;
-  badgeIcon: 'haldi' | 'reception' | 'muhurtham';
+  badgeIcon: 'reception' | 'muhurtham';
   description: string;
 }
 
@@ -75,20 +75,6 @@ export const weddingData = {
     'Relatives & Friends',
   ],
   festivities: [
-    {
-      id: 'haldi',
-      name: 'Haldi Ceremony',
-      dayLabel: 'MON, 21 DEC',
-      timeLabel: 'Auspicious Morning',
-      venue: 'N.G. Palli, Madanapalle',
-      dressCode: 'Marigold Yellow & Ivory',
-      swatchColors: ['#F4B41A', '#FFF6D6'],
-      gradient: 'from-[#FFF4CC] via-[#FDE69C] to-[#F7CE68]',
-      accentText: 'text-[#704A04]',
-      badgeIcon: 'haldi',
-      description:
-        'A vibrant celebration of sacred turmeric blessings, joyful rituals, and warm family togetherness.',
-    },
     {
       id: 'reception',
       name: 'Reception Night',
