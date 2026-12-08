@@ -4,8 +4,6 @@ export interface CeremonyEvent {
   dayLabel: string;
   timeLabel: string;
   venue: string;
-  dressCode: string;
-  swatchColors: [string, string];
   gradient: string;
   accentText: string;
   badgeIcon: 'reception' | 'muhurtham';
@@ -81,8 +79,6 @@ export const weddingData = {
       dayLabel: 'TUE, 22 DEC',
       timeLabel: '7:00 PM Onwards',
       venue: 'Sri Chowdeshwari Devi Kalyana Mandapam',
-      dressCode: 'Blush Rose, Lilac & Gold',
-      swatchColors: ['#9D4E6E', '#E3C3D4'],
       gradient: 'from-[#F6E2EB] via-[#E8C5D6] to-[#D4A0B9]',
       accentText: 'text-[#5A1E38]',
       badgeIcon: 'reception',
@@ -95,8 +91,6 @@ export const weddingData = {
       dayLabel: 'WED, 23 DEC',
       timeLabel: 'Auspicious Muhurtham',
       venue: 'Sri Chowdeshwari Devi Kalyana Mandapam',
-      dressCode: 'Festive Crimson, Gold & Kanjeevaram',
-      swatchColors: ['#7B1F2E', '#D4AF37'],
       gradient: 'from-[#8A2434] via-[#6B1826] to-[#4A0F19]',
       accentText: 'text-[#FCEFCF]',
       badgeIcon: 'muhurtham',

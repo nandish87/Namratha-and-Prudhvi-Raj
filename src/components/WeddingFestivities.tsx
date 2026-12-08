@@ -66,7 +66,7 @@ export const WeddingFestivities: React.FC = () => {
       </div>
 
       {/* 3D Stacked Card Carousel */}
-      <div className="relative mt-10 mx-auto max-w-[680px] h-[410px] sm:h-[430px] flex items-center justify-center select-none">
+      <div className="relative mt-10 mx-auto max-w-[680px] h-[340px] sm:h-[360px] flex items-center justify-center select-none">
         <AnimatePresence initial={false}>
           {events.map((event, idx) => {
             const offset = getRelativeOffset(idx);
@@ -99,7 +99,7 @@ export const WeddingFestivities: React.FC = () => {
                   zIndex: 20 - Math.abs(offset) * 5,
                 }}
                 transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-                className={`absolute w-[280px] sm:w-[310px] rounded-[28px] bg-gradient-to-b ${event.gradient} p-6 sm:p-7 shadow-[0_24px_50px_rgba(65,25,35,0.2)] border ${
+                className={`absolute w-[280px] sm:w-[310px] rounded-[28px] bg-gradient-to-b ${event.gradient} px-6 py-8 sm:px-7 sm:py-9 shadow-[0_24px_50px_rgba(65,25,35,0.2)] border ${
                   isDark ? 'border-[#E8CF8E]/45' : 'border-white/75'
                 } flex flex-col items-center text-center ${
                   isCenter ? 'cursor-grab active:cursor-grabbing' : 'cursor-pointer'
@@ -130,44 +130,12 @@ export const WeddingFestivities: React.FC = () => {
                 </p>
 
                 <p
-                  className={`mt-3 text-xs leading-relaxed line-clamp-2 ${
+                  className={`mt-3 text-xs leading-relaxed ${
                     isDark ? 'text-[#FAF3E6]/85' : 'text-[#4C3236]/90'
                   }`}
                 >
                   {event.description}
                 </p>
-
-                {/* Dress Code Pill */}
-                <div
-                  className={`mt-5 w-full rounded-2xl p-3 flex items-center gap-3 text-left border ${
-                    isDark
-                      ? 'bg-[#2C0910]/45 border-[#E8CF8E]/30'
-                      : 'bg-white/70 border-white/80'
-                  }`}
-                >
-                  <div
-                    className="w-9 h-9 rounded-xl shrink-0 border border-white/70 shadow-sm"
-                    style={{
-                      background: `linear-gradient(135deg, ${event.swatchColors[0]}, ${event.swatchColors[1]})`,
-                    }}
-                  />
-                  <div className="min-w-0">
-                    <p
-                      className={`font-display text-[9px] tracking-[0.2em] uppercase ${
-                        isDark ? 'text-[#E8CF8E]' : 'text-[#8F6A24]'
-                      }`}
-                    >
-                      Dress Code
-                    </p>
-                    <p
-                      className={`text-xs font-semibold truncate ${
-                        isDark ? 'text-[#FFF8EB]' : 'text-[#3B1E24]'
-                      }`}
-                    >
-                      {event.dressCode}
-                    </p>
-                  </div>
-                </div>
               </motion.div>
             );
           })}
