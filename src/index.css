@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-ivory: #F8F3EC;
+    --bg-sage: #EAEFE6;
+    --ink-burgundy: #5A1E2B;
+    --ink-wine: #7A2838;
+    --ink-charcoal: #2F2325;
+    --gold-primary: #C49A45;
+    --gold-light: #E8CF8E;
+    --gold-dark: #8F6A24;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.font-script {
+  font-family: 'Alex Brush', cursive;
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-serif-body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Subtle silk & damask paper texture */
+.silk-paper-bg {
+  background-color: #F7F2EA;
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(212, 175, 105, 0.10) 0%, transparent 45%),
+    radial-gradient(circle at 80% 35%, rgba(214, 180, 190, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(196, 154, 69, 0.08) 0%, transparent 50%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(196, 154, 69, 0.018) 0px,
+      rgba(196, 154, 69, 0.018) 1px,
+      transparent 1px,
+      transparent 16px
+    );
+}
+
+.sage-damask-border {
+  background-color: #E7ECE2;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.45) 0%, rgba(218, 226, 211, 0.45) 100%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(130, 146, 118, 0.06) 0px,
+      rgba(130, 146, 118, 0.06) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(120deg, #8F6A24 0%, #D2AA52 38%, #F4DF9F 50%, #C49A45 65%, #8F6A24 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+@keyframes floatPetal {
+  0% {
+    transform: translateY(-10vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(105vh) translateX(48px) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.petal-fall {
+  animation: floatPetal linear infinite;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EDE4;
+}
+::-webkit-scrollbar-thumb {
+  background: #CFAF6E;
+  border-radius: 9999px;
+}
